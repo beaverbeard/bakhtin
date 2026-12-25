@@ -1,7 +1,7 @@
 {
   "name": "bakhtin",
   "displayName": "Бахтин",
-  "version": "1.1.1",
+  "version": "1.2.0",
   "description": "Для русского языка · For Russian. Пишет посты, письма и статьи по вашему брифу и материалам, учитывая нужный стиль. / Writes posts, emails and articles from your brief and material in the style you need.",
   "author": {
     "name": "Rodion Scryabin (beaverbeard)",
